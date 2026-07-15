@@ -1,16 +1,16 @@
-# Goibibo-Style Hotel & Homestay Booking Web Application
+# Stayrelax - Hotel & Homestay Booking Web Application
 
-A premium, full-stack travel booking application styled exactly like **Goibibo**, built using **React (Vite)**, **Node.js (Express)**, and **MongoDB (Mongoose)**.
+A premium, full-stack travel booking application styled after Goibibo but branded as **Stayrelax**, built using **React (Vite)**, **Node.js (Express)**, and **MongoDB (Mongoose)**.
 
 ---
 
 ## Key Features
 
-1.  **Vibrant Goibibo UI Theme**: A bright light-gray layout featuring Goibibo's signature deep blue curved brand headers (`#094cb5` to `#1562df`) and active orange buttons (`#ff6f00`).
-2.  **Goibibo Logo**: Custom code-rendered logo matching the official design (`go` in orange/blue circle + `ibibo` text).
+1.  **Vibrant Blue & Orange UI Theme**: A bright light-gray layout featuring Stayrelax's signature deep blue curved brand headers (`#094cb5` to `#1562df`) and active orange buttons (`#ff6f00`).
+2.  **Stayrelax Logo**: Custom code-rendered logo matching the official design (`SR` badge + `Stayrelax` text).
 3.  **Domestic/International Toggles**: Radio control selectors at the top of the search panel to switch between domestic and international searches.
 4.  **Floating Search Engine Bar**: Search stays by location keywords, check-in date, check-out date, and capacity (guests & rooms selectors).
-5.  **goCash Rewards Integration**: Special promo banners offering "goCash" reward points on new bookings (e.g. *Earn 100 goCash on your first booking!*).
+5.  **Stayrelax Cash Integration**: Special promo banners offering "Stayrelax Cash" reward points on new bookings (e.g. *Get 100 Stayrelax Cash on your first booking!*).
 6.  **Horizontal Vacation Tabs**: Instantly filter seeded properties under categories: *Beach Vacations*, *Stay Like Royals*, *Mountains Calling*, *Weekend Getaways*, *Indian Pilgrimages*, and *Party Destinations*.
 7.  **High-Fidelity Hotel Info Page**: Transition to a dedicated property details sub-view on card clicks, containing:
     *   **Blue Search Update Header**: Prefilled with active booking dates and guest numbers.

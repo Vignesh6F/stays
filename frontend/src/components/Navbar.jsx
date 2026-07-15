@@ -22,13 +22,13 @@ const Navbar = ({ activeTab, setActiveTab, onLoginClick }) => {
       position: 'relative',
       zIndex: 110,
     }}>
-      {/* Logo resembling Goibibo */}
+      {/* Logo resembling Stayrelax */}
       <div style={{ display: 'flex', alignItems: 'center', cursor: 'pointer' }} onClick={() => setActiveTab('rooms')}>
         <span style={{ fontSize: '1.6rem', fontWeight: 900, color: '#fff', display: 'flex', alignItems: 'center', letterSpacing: '-0.02em' }}>
           <span style={{
             backgroundColor: 'var(--color-secondary)',
             color: '#fff',
-            borderRadius: '50%',
+            borderRadius: '10px',
             width: '34px',
             height: '34px',
             display: 'inline-flex',
@@ -36,10 +36,10 @@ const Navbar = ({ activeTab, setActiveTab, onLoginClick }) => {
             justifyContent: 'center',
             fontSize: '1.2rem',
             fontWeight: 900,
-            marginRight: '2px',
+            marginRight: '6px',
             boxShadow: '0 2px 6px rgba(0, 0, 0, 0.15)'
-          }}>go</span>
-          <span>ibibo</span>
+          }}>SR</span>
+          <span>Stay<span style={{ color: '#ffb366', fontWeight: 500 }}>relax</span></span>
         </span>
       </div>
 

@@ -131,7 +131,7 @@ const RoomsCatalog = ({ onBookTrigger, onLoginTrigger }) => {
         }}>
           <span style={{ fontSize: '1.2rem' }}>💰</span>
           <span>
-            Get <span style={{ color: 'var(--color-secondary)' }}>100 goCash Rewards*</span> on your first booking
+            Get <span style={{ color: 'var(--color-secondary)' }}>100 Stayrelax Cash*</span> on your first booking
           </span>
         </div>
 
